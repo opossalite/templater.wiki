@@ -28,7 +28,7 @@ Conditionals and if statements also exist. Here's an example:
     [CODE-BLOCK]
     end
     
-Parentheses take first priority, then 'not', 'and', and finally 'or'. In this case, if the variable COLOR is equal to the value 'blue', or if COLOR is equal to 'green', then we'll run the first block. Otherwise, we will run the second code block. An else statement is not necessary, but an end statement is.
+Parentheses are not required in a conditional statement. Parentheses take first priority, then 'not', 'and', and finally 'or'. In this case, if the variable COLOR is equal to the value 'blue', or if COLOR is equal to 'green', then we'll run the first block. Otherwise, we will run the second code block. An else statement is not necessary, but an end statement is.
 
 Next, we have the exclude keyword. This can be used to exclude a file or directory from being copied into the output folder, which is useful in cases where you want to copy a different file depending on a variable value.
     
