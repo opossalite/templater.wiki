@@ -1,4 +1,4 @@
-## How To Use
+## Configuration
 Next to templater.py, you need a templates directory and a config.txt. The templates directory can be laid out in any way that you wish, and by default the entire tree in this directory will be copied to a new directory called output. You will specify variable values in config.txt, and Templater will automatically fill these into the provided template. You can also specify conditionals and exclude files in the config.
 
 ### Template
@@ -49,6 +49,6 @@ Templater has the ability to compare/check the output against a given directory 
 ## Usage
 To use this program, simply run
 
-    python templater.py
+    python templater.py [OPTIONS]
     
 Make sure a config file and a template directory are present. Any output directory that exists will be deleted and replaced.
