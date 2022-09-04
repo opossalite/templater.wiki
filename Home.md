@@ -47,8 +47,22 @@ Templater has the ability to compare/check the output against a given directory 
     -c [target_directory]
 
 ## Usage
-To use this program, simply run
+To use this program, simply run this command if you have it installed to your system:
+
+    templater [OPTIONS]
+
+or this command if you copied the templater.py file to your directory:
 
     python templater.py [OPTIONS]
+
+For information about what you could place in [OPTIONS], use the -h flag when running Templater.
     
 Make sure a config file and a template directory are present. Any output directory that exists will be deleted and replaced.
+
+## Common Errors
+
+    The config file does not exist!
+    The template folder does not exist!
+
+You are missing a config.txt or a template/ folder in the directory the command was run or in the directory you specified with the -d flag. Make sure to provide both of these.
+
