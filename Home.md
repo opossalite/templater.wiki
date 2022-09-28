@@ -40,6 +40,11 @@ There is also the ability to exclude from a check. This can be used to reduce th
     exclude_check "example.txt"
     exclude_check "examplefolder"
 
+Coming soon is the ability to simply copy a file without opening it to replace variables. This can be very useful for files where you don't have any variables to replace, or for non-text-based files like images, which cause Templater to crash.
+
+    exclude_variables "example.png"
+    exclude_variables "examplefolder"
+
 ### Checking
 Templater has the ability to compare/check the output against a given directory on your computer. Depending on the use case, this may be very useful. A great example is dot files in Linux configs. I use the check feature in Templater to ensure the dot files on my computer match up with the output of Templater. Simply add either of these parameters when running Templater:
 
